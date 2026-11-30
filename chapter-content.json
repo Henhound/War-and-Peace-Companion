@@ -1,0 +1,597 @@
+{
+  "edition": "Louise and Aylmer Maude translation",
+  "reading": "Book One · Chapter 12",
+  "cutoff": "Book One · end of Chapter 11",
+  "updated": "2026-11-29",
+  "characters": [
+    [
+      "Pierre Bezukhov",
+      "Pyotr, Peter",
+      "Bezukhovs",
+      "Young man educated abroad; socially awkward and thoughtful. Friend of Prince Andrew.",
+      [
+        1,
+        4
+      ],
+      "Pierre Bezukhov"
+    ],
+    [
+      "Count Cyril Bezukhov",
+      "Kirill, Count Bezukhov",
+      "Bezukhovs",
+      "Pierre’s wealthy father, seriously ill in Moscow.",
+      [
+        1,
+        10
+      ],
+      "count-bezukhov"
+    ],
+    [
+      "Anna Pavlovna Scherer",
+      "Annette, Anna Pavlovna",
+      "Petersburg circle",
+      "Court lady who hosts the opening reception.",
+      [
+        1,
+        1
+      ],
+      "Anna Pavlovna Scherer"
+    ],
+    [
+      "Vicomte de Mortemart",
+      "Viscount",
+      "Petersburg circle",
+      "French aristocrat and guest at the reception.",
+      [
+        1,
+        2
+      ],
+      "Vicomte de Mortemart"
+    ],
+    [
+      "Abbé Morio",
+      "Abbé",
+      "Petersburg circle",
+      "Clergyman who discusses international peace.",
+      [
+        1,
+        3
+      ],
+      "Abbé Morio"
+    ],
+    [
+      "Dolokhov",
+      "Dólokhov",
+      "Petersburg circle",
+      "Officer in Anatole’s social circle.",
+      [
+        1,
+        9
+      ],
+      "Dolokhov"
+    ],
+    [
+      "Prince Andrew Bolkonsky",
+      "Andrei, André, Bolkonski",
+      "Bolkonskys",
+      "Pierre’s friend, married to Lise, preparing for military service.",
+      [
+        1,
+        4
+      ],
+      "Prince Andrew Bolkonsky"
+    ],
+    [
+      "Lise Bolkonskaya",
+      "Little princess, Lise Meinen",
+      "Bolkonskys",
+      "Andrei’s pregnant wife and a popular society figure.",
+      [
+        1,
+        4
+      ],
+      "Lise Bolkonskaya"
+    ],
+    [
+      "Princess Mary Bolkonskaya",
+      "Marya, Marie",
+      "Bolkonskys",
+      "Sister of the young Prince Bolkonsky; mentioned in Anna Pavlovna’s opening conversation.",
+      [
+        1,
+        1
+      ],
+      "Princess Mary Bolkonskaya"
+    ],
+    [
+      "Prince Vasili Kuragin",
+      "Vasily, Basil",
+      "Kuragins",
+      "Influential courtier and father of Hélène, Hippolyte and Anatole.",
+      [
+        1,
+        2
+      ],
+      "vasili"
+    ],
+    [
+      "Hélène Kuragina",
+      "Helene, Elena",
+      "Kuragins",
+      "Vasili’s daughter, admired in society.",
+      [
+        1,
+        2
+      ],
+      "Hélène Kuragina"
+    ],
+    [
+      "Hippolyte Kuragin",
+      "Ippolit",
+      "Kuragins",
+      "Vasili’s son and a guest at the reception.",
+      [
+        1,
+        2
+      ],
+      "hippolyte"
+    ],
+    [
+      "Anatole Kuragin",
+      "Anatol, Anatoly",
+      "Kuragins",
+      "Vasili’s extravagant son and part of Pierre’s social circle.",
+      [
+        1,
+        8
+      ],
+      "anatole"
+    ],
+    [
+      "Count Ilya Rostov",
+      "Ilya, the count",
+      "Rostovs",
+      "Generous Moscow host.",
+      [
+        1,
+        10
+      ],
+      "Count Ilya Rostov"
+    ],
+    [
+      "Countess Natalya Rostova",
+      "Natalia, the countess",
+      "Rostovs",
+      "Ilya’s wife and Natasha’s mother.",
+      [
+        1,
+        11
+      ],
+      "Countess Natalya Rostova"
+    ],
+    [
+      "Natasha Rostova",
+      "Natalya, Natasha",
+      "Rostovs",
+      "Lively thirteen-year-old daughter of the Rostovs.",
+      [
+        1,
+        11
+      ],
+      "Natasha Rostova"
+    ],
+    [
+      "Nicholas Rostov",
+      "Nikolai, Nikolay",
+      "Rostovs",
+      "Natasha’s older brother; a university student who wants to join the hussars.",
+      [
+        1,
+        11
+      ],
+      "Nicholas Rostov"
+    ],
+    [
+      "Petya Rostov",
+      "Peter, Petia",
+      "Rostovs",
+      "Natasha’s younger brother.",
+      [
+        1,
+        11
+      ],
+      "Petya Rostov"
+    ],
+    [
+      "Sonya",
+      "Sonia, Sofya",
+      "Rostovs",
+      "Young niece in the Rostov household.",
+      [
+        1,
+        11
+      ],
+      "Sonya"
+    ],
+    [
+      "Anna Mikhailovna Drubetskaya",
+      "Princess Drubetskaya",
+      "Drubetskoys",
+      "Boris’s mother, seeking support for his military career.",
+      [
+        1,
+        4
+      ],
+      "Anna Mikhailovna Drubetskaya"
+    ],
+    [
+      "Boris Drubetskoy",
+      "Bory, Boris",
+      "Drubetskoys",
+      "Anna Mikhailovna’s son and Nicholas’s friend.",
+      [
+        1,
+        11
+      ],
+      "boris"
+    ],
+    [
+      "General Kutuzov",
+      "Mikhail, Michael",
+      "Military",
+      "Russian commander; Andrei is preparing to serve on his staff.",
+      [
+        1,
+        4
+      ],
+      "General Kutuzov"
+    ],
+    [
+      "Pierre Bezukhov",
+      "Pyotr, Peter",
+      "Bezukhovs",
+      "Young man recently returned from his education abroad; son of Count Bezukhov.",
+      [
+        1,
+        2
+      ],
+      "Pierre Bezukhov"
+    ],
+    [
+      "Count Bezukhov",
+      "Count Bezúkhov",
+      "Bezukhovs",
+      "Pierre’s father, seriously ill in Moscow.",
+      [
+        1,
+        2
+      ],
+      "count-bezukhov"
+    ],
+    [
+      "Prince Vasili",
+      "Vasily, Basil",
+      "Kuragins",
+      "Influential courtier; discusses his family and politics with Anna Pavlovna.",
+      [
+        1,
+        1
+      ],
+      "vasili"
+    ],
+    [
+      "Prince Anatole",
+      "Anatol, Anatoly",
+      "Kuragins",
+      "Vasili’s younger son, discussed by his father and Anna Pavlovna.",
+      [
+        1,
+        1
+      ],
+      "anatole"
+    ],
+    [
+      "Prince Hippolyte",
+      "Ippolit",
+      "Kuragins",
+      "Vasili’s son, mentioned during his father’s conversation.",
+      [
+        1,
+        1
+      ],
+      "hippolyte"
+    ],
+    [
+      "Boris",
+      "Bory",
+      "Drubetskoys",
+      "Anna Mikhailovna’s son; she seeks a military appointment for him.",
+      [
+        1,
+        4
+      ],
+      "boris"
+    ],
+    [
+      "Lise Bolkonskaya",
+      "Little princess, Lise Meinen",
+      "Bolkonskys",
+      "Popular young princess who is expecting a child.",
+      [
+        1,
+        2
+      ],
+      "Lise Bolkonskaya"
+    ],
+    [
+      "General Kutuzov",
+      "Kutúzov",
+      "Military",
+      "Military commander mentioned in the opening conversation.",
+      [
+        1,
+        1
+      ],
+      "General Kutuzov"
+    ],
+    [
+      "Prince Bolkonsky",
+      "Old Prince, Bolkonski",
+      "Bolkonskys",
+      "Princess Mary’s father, a retired military figure living in the country.",
+      [
+        1,
+        1
+      ],
+      "Prince Bolkonsky"
+    ],
+    [
+      "Julie Karagina",
+      "Julie, Karágina",
+      "Moscow society",
+      "Young visitor at the Rostov name-day gathering.",
+      [
+        1,
+        11
+      ],
+      "Julie Karagina"
+    ],
+    [
+      "Marya Lvovna Karagina",
+      "Márya Lvóvna",
+      "Moscow society",
+      "A visitor at the Rostov house with her daughter.",
+      [
+        1,
+        10
+      ],
+      "Marya Lvovna Karagina"
+    ]
+  ],
+  "families": [
+    [
+      "Bolkonskys",
+      "Andrei and Marya are siblings. Andrei is married to Lise.",
+      [
+        1,
+        4
+      ]
+    ],
+    [
+      "Kuragins",
+      "Prince Vasili is father to Hélène, Hippolyte and Anatole.",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      "Rostovs",
+      "Count Ilya and Countess Natalya are parents in the Rostov household. Natasha, Nikolai and Petya are siblings; Sonya is their cousin.",
+      [
+        1,
+        11
+      ]
+    ],
+    [
+      "Drubetskoys",
+      "Anna Mikhailovna is Boris’s mother. Boris and Nikolai are friends.",
+      [
+        1,
+        11
+      ]
+    ],
+    [
+      "Bezukhovs",
+      "Count Cyril is Pierre’s father. Pierre and Andrei are friends.",
+      [
+        1,
+        4
+      ]
+    ],
+    [
+      "Bolkonskys",
+      "Princess Mary has a brother married to Lise Meinen.",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      "Kuragins",
+      "Vasili has two sons, Hippolyte and Anatole, and a daughter.",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      "Bezukhovs",
+      "Pierre is the son of Count Bezukhov.",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      "Drubetskoys",
+      "Princess Anna Mikhailovna is seeking a military appointment for her son Boris.",
+      [
+        1,
+        4
+      ]
+    ]
+  ],
+  "timeline": [
+    [
+      "Chapter 1 · Petersburg",
+      "Anna Pavlovna and Prince Vasili discuss European politics and family affairs.",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      "Chapter 2 · Reception",
+      "Guests arrive at Anna Pavlovna’s gathering.",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      "Chapter 4 · Petersburg",
+      "Anna Mikhailovna seeks Vasili’s help for her son.",
+      [
+        1,
+        4
+      ]
+    ],
+    [
+      "Opening chapters · Petersburg",
+      "Anna Pavlovna’s reception introduces society figures and debate about Napoleon.",
+      [
+        1,
+        5
+      ]
+    ],
+    [
+      "Petersburg · after the reception",
+      "Pierre and Andrei talk privately; Pierre later joins Anatole’s circle.",
+      [
+        1,
+        9
+      ]
+    ],
+    [
+      "Moscow · name day",
+      "The Rostov household gathers for a family celebration. Count Bezukhov’s illness is a subject of conversation.",
+      [
+        1,
+        10
+      ]
+    ],
+    [
+      "Chapter 11 · Moscow",
+      "The younger members of the Rostov household join the gathering.",
+      [
+        1,
+        11
+      ]
+    ]
+  ],
+  "context": [
+    [
+      "Setting",
+      "Russia, 1805. The opening social scenes take place in Petersburg and Moscow.",
+      [
+        1,
+        10
+      ]
+    ],
+    [
+      "French in Russian society",
+      "French was widely used by members of the Russian aristocracy.",
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "Name days",
+      "A traditional celebration associated with the saint whose name a person bears.",
+      [
+        1,
+        10
+      ]
+    ],
+    [
+      "Titles",
+      "Prince, princess, count and countess are aristocratic titles, not necessarily indications of immediate royal kinship.",
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "Setting",
+      "Petersburg, Russia, 1805.",
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "names": [
+    [
+      "Given name + patronymic",
+      "A patronymic identifies a person's father: -ovich or -evich for men, -ovna or -evna for women.",
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "Surname forms",
+      "Russian surnames often have masculine and feminine endings (for example, -ov and -ova).",
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "Nicknames and translations",
+      "Russian given names may appear in familiar forms or English equivalents.",
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "Two Annas",
+      "Anna Pavlovna hosts the Petersburg reception; Anna Mikhailovna is Boris’s mother.",
+      [
+        1,
+        4
+      ]
+    ]
+  ],
+  "schema": 2,
+  "defaultPosition": {
+    "book": 1,
+    "chapter": 12,
+    "finished": false
+  },
+  "coverage": [
+    1,
+    11
+  ],
+  "books": [
+    {
+      "id": 1,
+      "label": "Book One",
+      "chapters": 28
+    }
+  ],
+  "source": "Maude public-domain text, Book One, Chapters I–XI"
+}
