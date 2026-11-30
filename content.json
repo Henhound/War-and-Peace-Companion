@@ -1,0 +1,212 @@
+{
+  "edition": "Maude chapter numbering (provisional)",
+  "reading": "Book One · Chapter 12",
+  "cutoff": "Book One · end of Chapter 11",
+  "updated": "2026-11-29",
+  "characters": [
+    [
+      "Pierre Bezukhov",
+      "Pyotr, Peter",
+      "Bezukhovs",
+      "Young man educated abroad; socially awkward and thoughtful. Friend of Andrei."
+    ],
+    [
+      "Count Cyril Bezukhov",
+      "Kirill, Count Bezukhov",
+      "Bezukhovs",
+      "Pierre’s wealthy father, seriously ill in Moscow."
+    ],
+    [
+      "Anna Pavlovna Scherer",
+      "Annette, Anna Pavlovna",
+      "Petersburg circle",
+      "Court lady who hosts the opening reception."
+    ],
+    [
+      "Vicomte de Mortemart",
+      "Viscount",
+      "Petersburg circle",
+      "French aristocrat and guest at the reception."
+    ],
+    [
+      "Abbé Morio",
+      "Abbé",
+      "Petersburg circle",
+      "Clergyman who discusses international peace."
+    ],
+    [
+      "Dolokhov",
+      "Dólokhov",
+      "Petersburg circle",
+      "Officer in Anatole’s social circle."
+    ],
+    [
+      "Prince Andrei Bolkonsky",
+      "Andrew, André",
+      "Bolkonskys",
+      "Pierre’s friend, married to Lise, preparing for military service."
+    ],
+    [
+      "Lise Bolkonskaya",
+      "Little princess, Lise Meinen",
+      "Bolkonskys",
+      "Andrei’s pregnant wife and a popular society figure."
+    ],
+    [
+      "Princess Marya Bolkonskaya",
+      "Mary, Marie",
+      "Bolkonskys",
+      "Andrei’s sister."
+    ],
+    [
+      "Prince Vasili Kuragin",
+      "Vasily, Basil",
+      "Kuragins",
+      "Influential courtier and father of Hélène, Hippolyte and Anatole."
+    ],
+    [
+      "Hélène Kuragina",
+      "Helene, Elena",
+      "Kuragins",
+      "Vasili’s daughter, admired in society."
+    ],
+    [
+      "Hippolyte Kuragin",
+      "Ippolit",
+      "Kuragins",
+      "Vasili’s son and a guest at the reception."
+    ],
+    [
+      "Anatole Kuragin",
+      "Anatol, Anatoly",
+      "Kuragins",
+      "Vasili’s extravagant son and part of Pierre’s social circle."
+    ],
+    [
+      "Count Ilya Rostov",
+      "Ilya, the count",
+      "Rostovs",
+      "Generous Moscow host."
+    ],
+    [
+      "Countess Natalya Rostova",
+      "Natalia, the countess",
+      "Rostovs",
+      "Ilya’s wife and Natasha’s mother."
+    ],
+    [
+      "Natasha Rostova",
+      "Natalya, Natasha",
+      "Rostovs",
+      "Lively thirteen-year-old daughter of the Rostovs."
+    ],
+    [
+      "Nikolai Rostov",
+      "Nicholas, Nikolay",
+      "Rostovs",
+      "Natasha’s older brother and Boris’s childhood friend."
+    ],
+    [
+      "Petya Rostov",
+      "Peter, Petia",
+      "Rostovs",
+      "Natasha’s younger brother."
+    ],
+    [
+      "Sonya",
+      "Sonia, Sofya",
+      "Rostovs",
+      "Young niece in the Rostov household."
+    ],
+    [
+      "Anna Mikhailovna Drubetskaya",
+      "Princess Drubetskaya",
+      "Drubetskoys",
+      "Boris’s mother, seeking support for his military career."
+    ],
+    [
+      "Boris Drubetskoy",
+      "Bory, Boris",
+      "Drubetskoys",
+      "Anna Mikhailovna’s son and Nikolai’s friend."
+    ],
+    [
+      "General Kutuzov",
+      "Mikhail, Michael",
+      "Military",
+      "Russian commander; Andrei is preparing to serve on his staff."
+    ]
+  ],
+  "families": [
+    [
+      "Bolkonskys",
+      "Andrei and Marya are siblings. Andrei is married to Lise."
+    ],
+    [
+      "Kuragins",
+      "Prince Vasili is father to Hélène, Hippolyte and Anatole."
+    ],
+    [
+      "Rostovs",
+      "Count Ilya and Countess Natalya are parents in the Rostov household. Natasha, Nikolai and Petya are siblings; Sonya is their cousin."
+    ],
+    [
+      "Drubetskoys",
+      "Anna Mikhailovna is Boris’s mother. Boris and Nikolai are friends."
+    ],
+    [
+      "Bezukhovs",
+      "Count Cyril is Pierre’s father. Pierre and Andrei are friends."
+    ]
+  ],
+  "timeline": [
+    [
+      "Opening chapters · Petersburg",
+      "Anna Pavlovna’s reception introduces society figures and debate about Napoleon."
+    ],
+    [
+      "Petersburg · after the reception",
+      "Pierre and Andrei talk privately; Pierre later joins Anatole’s circle."
+    ],
+    [
+      "Moscow · name day",
+      "The Rostov household gathers for a family celebration. Count Bezukhov’s illness is a subject of conversation."
+    ]
+  ],
+  "context": [
+    [
+      "Setting",
+      "Russia, 1805. The opening social scenes take place in Petersburg and Moscow."
+    ],
+    [
+      "French in Russian society",
+      "French was widely used by members of the Russian aristocracy."
+    ],
+    [
+      "Name days",
+      "A traditional celebration associated with the saint whose name a person bears."
+    ],
+    [
+      "Titles",
+      "Prince, princess, count and countess are aristocratic titles, not necessarily indications of immediate royal kinship."
+    ]
+  ],
+  "names": [
+    [
+      "Given name + patronymic",
+      "Anna Pavlovna means Anna, daughter of Pavel. Anna Mikhailovna means Anna, daughter of Mikhail."
+    ],
+    [
+      "Surname forms",
+      "Rostov and Rostova, Bolkonsky and Bolkonskaya, are masculine and feminine forms of the same family names."
+    ],
+    [
+      "Nicknames and translations",
+      "Natasha is a familiar form of Natalya; Andrei may be Andrew or André."
+    ],
+    [
+      "Two Annas",
+      "Anna Pavlovna hosts the Petersburg reception; Anna Mikhailovna is Boris’s mother."
+    ]
+  ]
+}
