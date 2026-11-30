@@ -1,15 +1,15 @@
 # War and Peace reading companion
 
-A mobile-first, offline-capable reading companion. No server, API key or build step. Current reading position: Book One, Chapter 12 (in progress); Maude numbering provisional. Maximum spoiler cutoff: end of Chapter 11.
+Mobile-first, offline-capable companion to the Louise and Aylmer Maude translation. Current content covers Book One through Chapter 11. No server, build step or API key.
+
+## Reading position
+Choose a chapter, mark it finished only once you've read it, or use Previous/Next. The position is stored locally on the device. All reference sections and search results are filtered to the earlier of the selected completed chapter and prepared coverage. Book One (28 chapters) is selectable; subsequent books will be added as reading advances. Moving ahead does not generate content or notify ChatGPT. Report new reading progress in the ChatGPT project to expand the material.
 
 ## Launch
-In Settings → Pages, select Deploy from a branch → main → /(root). GitHub Free requires a public repository for Pages; private repositories require an eligible paid GitHub plan. Pages may be public even if its source repository is private. Open the published HTTPS site in Chrome and install or add to home screen. Open it online once, then test airplane mode.
+GitHub Pages: main, /(root). Open the HTTPS site in Chrome, add to home screen and open online once before testing airplane mode.
 
 ## Maintenance
-`content.json` is the single source of truth for characters, family relationships, timeline, historical context and names. Follow `AGENTS.md` for every update. No personal information or future plot content belongs here.
+`chapter-content.json` is the active, chapter-gated source of truth. Follow `AGENTS.md` when expanding it. Legacy `content.json` is retained for older cached app versions only. Keep the service worker compatible with the active data. No future plot content or personal information.
 
 ## Roadmap
-- Initial searchable character cards and reference sections.
-- Confirm the reader's edition and chapter numbering.
-- Add character links, family-tree diagrams, chapter-specific recaps and optional local reading progress.
-- Test installation, offline caching, and accessibility on Android.
+Interactive family trees, clickable cross-references, more chapter-specific recaps, and Android offline testing.
