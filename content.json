@@ -1,140 +1,182 @@
 {
-  "edition": "Maude chapter numbering (provisional)",
+  "edition": "Louise and Aylmer Maude translation",
   "reading": "Book One · Chapter 12",
   "cutoff": "Book One · end of Chapter 11",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "characters": [
     [
-      "Pierre Bezukhov",
-      "Pyotr, Peter",
-      "Bezukhovs",
-      "Young man educated abroad; socially awkward and thoughtful. Friend of Andrei."
-    ],
-    [
-      "Count Cyril Bezukhov",
-      "Kirill, Count Bezukhov",
-      "Bezukhovs",
-      "Pierre’s wealthy father, seriously ill in Moscow."
-    ],
-    [
       "Anna Pavlovna Scherer",
-      "Annette, Anna Pavlovna",
+      "Anna Pávlovna, Annette Schérer",
       "Petersburg circle",
-      "Court lady who hosts the opening reception."
+      "A forty-year-old maid of honor and favorite of the dowager empress. She hosts fashionable Petersburg receptions, passionately champions Emperor Alexander against Napoleon, and carefully manages social connections. She proposes a marriage between Anatole and Princess Mary."
+    ],
+    [
+      "Prince Vasili Kuragin",
+      "Vasíli Kurágin, Vasily, Basil",
+      "Kuragins",
+      "Influential courtier and father of Hélène, Hippolyte and Anatole. He secured Boris’s transfer to the Guards and reportedly helped hush up Anatole’s scandal. Through his wife he is next heir to Count Bezukhov, according to Anna Mikhailovna, who suspects his visit to Moscow concerns the count’s illness."
+    ],
+    [
+      "Prince Anatole Kuragin",
+      "Anatole, Anatoly, Kurágin",
+      "Kuragins",
+      "Vasili’s extravagant younger son; handsome, impulsive and a notorious Petersburg rake. Dolokhov lives with him and Pierre joins his parties. Moscow society reports that Anatole was ordered out of Petersburg after the bear incident, though his father managed to hush up the affair."
+    ],
+    [
+      "Prince Hippolyte Kuragin",
+      "Hippolyte, Ippolit, Kurágin",
+      "Kuragins",
+      "Vasili’s son and Hélène’s brother. He introduces the vicomte, resembles his sister physically but lacks her beauty, and makes oddly confident remarks. He sits close to Lise during the vicomte’s story."
+    ],
+    [
+      "Princess Mary Bolkonskaya",
+      "Mary, Marya, Marie, Bolkónskaya",
+      "Bolkonskys",
+      "A wealthy young princess living in the country with her strict, eccentric father. Sister of the young Prince Bolkonsky, who married Lise Meinen. Anna Pavlovna considers her a possible match for Anatole; Mary herself has not appeared."
+    ],
+    [
+      "Prince Bolkonsky",
+      "Old prince, Bolkónski",
+      "Bolkonskys",
+      "Father of Princess Mary and the younger Prince Bolkonsky. A wealthy, eccentric retired military figure living in the country, nicknamed the King of Prussia. Anna Pavlovna describes him as stingy and difficult."
+    ],
+    [
+      "Prince Andrew Bolkonsky",
+      "Andrew, Andrei, André, Bolkónski, Bolkonski",
+      "Bolkonskys",
+      "Lise’s husband, Princess Mary’s brother and Kutuzov’s aide-de-camp. Pierre admires his intelligence, discipline and strength of will. Andrew feels suffocated by Petersburg society and marriage, sees military service as an escape, and advises Pierre to abandon Anatole’s dissipated company."
+    ],
+    [
+      "Lise Bolkonskaya",
+      "Little princess, Lise Meinen, Princess Bolkónskaya",
+      "Bolkonskys",
+      "Andrew’s pregnant wife and Princess Mary’s sister-in-law. Usually charming in company, she privately fears being left in the country without her friends while Andrew goes to war. She feels he has grown cold toward her."
+    ],
+    [
+      "General Kutuzov",
+      "Michael Ilarionovich, Mikhail, Kutúzov",
+      "Military",
+      "Commander in chief of the Russian army. Prince Andrew is his aide-de-camp. Anna Mikhailovna also hopes to secure a staff appointment for Boris, but Vasili makes no promise."
     ],
     [
       "Vicomte de Mortemart",
-      "Viscount",
+      "Vicomte, Viscount",
       "Petersburg circle",
-      "French aristocrat and guest at the reception."
+      "French émigré presented as a distinguished guest by Anna Pavlovna. He tells the company an anecdote linking Napoleon, Mademoiselle George and the Duke of Enghien, whose execution the guests discuss."
     ],
     [
       "Abbé Morio",
-      "Abbé",
+      "Abbé, Abbe Morio",
       "Petersburg circle",
-      "Clergyman who discusses international peace."
+      "A cleric who advocates lasting peace through a European balance of power, with Russia leading an alliance. Pierre questions how such a balance could be achieved."
+    ],
+    [
+      "Pierre Bezukhov",
+      "Pierre, Monsieur Pierre, Bezúkhov, Petya (Anatole’s address)",
+      "Bezukhovs",
+      "Count Cyril’s favorite illegitimate son, twenty, educated abroad and undecided about his career. Intelligent, sincere and socially awkward, he admires Napoleon and trusts Andrew. According to Moscow gossip he has been sent back from Petersburg after a scandal involving a bear and a policeman. His father’s immense fortune is a subject of speculation; nothing is settled."
+    ],
+    [
+      "Count Cyril Bezukhov",
+      "Cyril Vladímirovich, Kirill, Bezúkhov",
+      "Bezukhovs",
+      "A wealthy and gravely ill aristocrat from Catherine’s time, father of numerous illegitimate children. Pierre is reportedly his favorite; he financed Pierre’s education. Anna Mikhailovna says Vasili is next heir through his wife, but the inheritance remains uncertain. He is Boris’s godfather."
+    ],
+    [
+      "Hélène Kuragina",
+      "Princess Hélène, Helene, Elena",
+      "Kuragins",
+      "Vasili’s daughter and Hippolyte’s sister. Her beauty, diamonds and composed smile attract attention at the salon; she follows the hostess’s reactions during the vicomte’s tale."
+    ],
+    [
+      "Anna Mikhailovna Drubetskaya",
+      "Princess Drubetskáya, Anna Mikháylovna",
+      "Drubetskoys",
+      "Poor but well-connected by birth, devoted to advancing her only son Boris. Her appeal to Vasili obtained his transfer to the Guards, though not a staff post. In Moscow she stays with her wealthy Rostov relations, where Boris grew up. Count Bezukhov is her mother’s second cousin and Boris’s godfather."
+    ],
+    [
+      "Boris Drubetskoy",
+      "Borís, Bory",
+      "Drubetskoys",
+      "Anna Mikhailovna’s only son, Count Cyril’s godson, raised for years with the Rostovs. Newly transferred to the Semenov Guards as a cornet. Tall, fair and composed, he contrasts with his impulsive childhood friend Nicholas. He jokes about Natasha’s doll and leaves to find her."
     ],
     [
       "Dolokhov",
       "Dólokhov",
       "Petersburg circle",
-      "Officer in Anatole’s social circle."
+      "A roughly twenty-five-year-old Semenov regiment officer, notorious gambler and duelist, living with Anatole. Cool-headed, confident and resourceful despite limited means. Moscow gossip reports he has been reduced to the ranks for the bear-and-policeman incident. His mother is Marya Ivanovna Dolokhova."
     ],
     [
-      "Prince Andrei Bolkonsky",
-      "Andrew, André",
-      "Bolkonskys",
-      "Pierre’s friend, married to Lise, preparing for military service."
-    ],
-    [
-      "Lise Bolkonskaya",
-      "Little princess, Lise Meinen",
-      "Bolkonskys",
-      "Andrei’s pregnant wife and a popular society figure."
-    ],
-    [
-      "Princess Marya Bolkonskaya",
-      "Mary, Marie",
-      "Bolkonskys",
-      "Andrei’s sister."
-    ],
-    [
-      "Prince Vasili Kuragin",
-      "Vasily, Basil",
-      "Kuragins",
-      "Influential courtier and father of Hélène, Hippolyte and Anatole."
-    ],
-    [
-      "Hélène Kuragina",
-      "Helene, Elena",
-      "Kuragins",
-      "Vasili’s daughter, admired in society."
-    ],
-    [
-      "Hippolyte Kuragin",
-      "Ippolit",
-      "Kuragins",
-      "Vasili’s son and a guest at the reception."
-    ],
-    [
-      "Anatole Kuragin",
-      "Anatol, Anatoly",
-      "Kuragins",
-      "Vasili’s extravagant son and part of Pierre’s social circle."
+      "Stevens",
+      "English naval officer",
+      "Petersburg circle",
+      "An English naval officer who bets Dolokhov fifty imperials that he cannot drink a bottle of rum while seated outside the window without support. Dolokhov wins."
     ],
     [
       "Count Ilya Rostov",
-      "Ilya, the count",
+      "Ilyá, Count Rostóv",
       "Rostovs",
-      "Generous Moscow host."
+      "A warm, generous Moscow host, husband of Countess Natalya and father of Natasha, Nicholas and Petya. He welcomes guests enthusiastically and affectionately embraces Natasha when she bursts into the drawing room. Sonya is his niece."
     ],
     [
       "Countess Natalya Rostova",
-      "Natalia, the countess",
+      "Nataly, Natalya, Countess Rostóva",
       "Rostovs",
-      "Ilya’s wife and Natasha’s mother."
+      "The count’s wife, about forty-five, who has had twelve children. Mother of Natasha, Nicholas and Petya among others. She shares Natasha’s name day and receives visitors with dignified fatigue, gently reproving Natasha’s exuberance."
+    ],
+    [
+      "Marya Lvovna Karagina",
+      "Márya Lvóvna Karágina",
+      "Moscow society",
+      "A proud, imposing visitor to the Rostov name-day reception, accompanied by her daughter. She disapproves of Pierre’s conduct and recounts the Petersburg scandal."
+    ],
+    [
+      "Marya Lvovna’s daughter",
+      "Young Karagina",
+      "Moscow society",
+      "A round-faced, smiling young woman accompanying her mother on the Rostov name-day visit. The text has not named her in this scene."
+    ],
+    [
+      "Dmitri Vasilevich",
+      "Dmítri Vasílevich",
+      "Rostov household",
+      "A man of good family who manages Count Rostov’s affairs and oversees preparations for the large dinner."
+    ],
+    [
+      "Marya Ivanovna Dolokhova",
+      "Márya Ivánovna",
+      "Moscow society",
+      "Dolokhov’s mother, described favorably by Marya Lvovna Karagina during the conversation about her son’s conduct."
+    ],
+    [
+      "Rostovs’ eldest daughter",
+      "Eldest daughter",
+      "Rostovs",
+      "The countess’s handsome eldest daughter helps her receive visitors on the name day. Not yet named in this scene."
     ],
     [
       "Natasha Rostova",
-      "Natalya, Natasha",
+      "Natásha, Nataly, Natalya",
       "Rostovs",
-      "Lively thirteen-year-old daughter of the Rostovs."
+      "The Rostovs’ lively thirteen-year-old youngest daughter, sharing her mother’s name day. Dark-eyed and curly-haired, she is spontaneous and affectionate, rushes into the drawing room with her doll Mimi and laughs uncontrollably. She dislikes being patronized as a child."
     ],
     [
-      "Nikolai Rostov",
-      "Nicholas, Nikolay",
+      "Nicholas Rostov",
+      "Nicholas, Nikolai, Nikolay",
       "Rostovs",
-      "Natasha’s older brother and Boris’s childhood friend."
-    ],
-    [
-      "Petya Rostov",
-      "Peter, Petia",
-      "Rostovs",
-      "Natasha’s younger brother."
+      "The count’s eldest son, a university student, and Natasha and Petya’s older brother. Shorter and more impulsive than his childhood friend Boris; curly-haired, open-faced and easily embarrassed in the drawing room."
     ],
     [
       "Sonya",
-      "Sonia, Sofya",
+      "Sónya, Sonia",
       "Rostovs",
-      "Young niece in the Rostov household."
+      "The count’s fifteen-year-old niece, part of the young people gathered in the Rostov household. She joins Natasha, Nicholas, Boris and Petya in the drawing room."
     ],
     [
-      "Anna Mikhailovna Drubetskaya",
-      "Princess Drubetskaya",
-      "Drubetskoys",
-      "Boris’s mother, seeking support for his military career."
-    ],
-    [
-      "Boris Drubetskoy",
-      "Bory, Boris",
-      "Drubetskoys",
-      "Anna Mikhailovna’s son and Nikolai’s friend."
-    ],
-    [
-      "General Kutuzov",
-      "Mikhail, Michael",
-      "Military",
-      "Russian commander; Andrei is preparing to serve on his staff."
+      "Petya Rostov",
+      "Pétya, Petia, Peter",
+      "Rostovs",
+      "The count’s youngest boy, plump and rosy-faced. He struggles to suppress his laughter during the visit and runs after Natasha and Boris."
     ]
   ],
   "families": [
@@ -147,30 +189,62 @@
       "Prince Vasili is father to Hélène, Hippolyte and Anatole."
     ],
     [
-      "Rostovs",
-      "Count Ilya and Countess Natalya are parents in the Rostov household. Natasha, Nikolai and Petya are siblings; Sonya is their cousin."
-    ],
-    [
       "Drubetskoys",
       "Anna Mikhailovna is Boris’s mother. Boris and Nikolai are friends."
     ],
     [
       "Bezukhovs",
-      "Count Cyril is Pierre’s father. Pierre and Andrei are friends."
+      "Count Cyril is Pierre’s father and Boris’s godfather. His fortune is the subject of speculation, with Vasili and Pierre mentioned as possible heirs."
+    ],
+    [
+      "Rostovs",
+      "Count Ilya and Countess Natalya are parents of Natasha, Nicholas and Petya. Sonya is the count’s niece. Boris grew up in their household."
     ]
   ],
   "timeline": [
     [
-      "Opening chapters · Petersburg",
-      "Anna Pavlovna’s reception introduces society figures and debate about Napoleon."
+      "Chapter 1 · Politics and matchmaking",
+      "Petersburg, July 1805. At her reception, Anna Pavlovna Scherer condemns Napoleon’s expansion and praises Emperor Alexander. Prince Vasili asks about a diplomatic appointment for his son, but Anna defends the rival candidate favored by the dowager empress. Their conversation turns to Vasili’s extravagant younger son Anatole. Anna suggests wealthy Princess Mary Bolkonskaya as a possible bride; Vasili asks her to pursue the idea. No marriage is arranged."
     ],
     [
-      "Petersburg · after the reception",
-      "Pierre and Andrei talk privately; Pierre later joins Anatole’s circle."
+      "Chapter 2 · The guests arrive",
+      "Anna Pavlovna receives members of the Petersburg elite, including Hélène, Hippolyte, the vicomte, the abbé and the pregnant little princess Lise. Guests dutifully greet the hostess’s elderly aunt. Pierre, the illegitimate son of the gravely ill Count Bezukhov, arrives newly educated abroad. His social awkwardness and earnest objections to the abbé’s peace proposal alarm Anna, who tries to keep the conversations orderly."
     ],
     [
-      "Moscow · name day",
-      "The Rostov household gathers for a family celebration. Count Bezukhov’s illness is a subject of conversation."
+      "Chapter 3 · The salon conversations",
+      "Anna Pavlovna gathers guests around the French vicomte, who tells an anecdote connected with the Duke of Enghien’s execution and Napoleon. Hélène attracts attention with her beauty; Hippolyte behaves oddly beside Lise. Elsewhere Pierre questions the Abbé Morio’s plan for a Russian-led alliance to preserve European peace. Their unusually earnest debate prompts Anna to intervene and move them into the larger group."
+    ],
+    [
+      "Chapter 4 · Andrew arrives; a favor for Boris",
+      "Prince Andrew arrives, visibly weary of society and distant toward Lise, but warmly greets Pierre. He confirms that he will serve under Kutuzov and that Lise will go to the country. When Vasili and Hélène prepare to leave, the impoverished Princess Anna Mikhailovna presses Vasili to obtain a Guards appointment for her son Boris. He agrees to speak to the emperor but refuses to guarantee a position on Kutuzov’s staff."
+    ],
+    [
+      "Chapter 5 · Pierre defends Napoleon",
+      "The conversation returns to Napoleon and the French Revolution. Pierre argues that Napoleon preserved important revolutionary principles and defends the execution of the Duke of Enghien as politically necessary, shocking the largely royalist company. Andrew intervenes with a more nuanced assessment of Napoleon’s accomplishments and objectionable acts. Hippolyte tells an awkward story that disperses the tension."
+    ],
+    [
+      "Chapter 6 · A private conversation",
+      "As the guests leave, Hippolyte pays conspicuous attention to Lise. Pierre goes to Andrew’s home, where they discuss the abbé’s peace theory and Pierre’s still-undecided career. Pierre has spent ten years abroad and has been choosing a profession for three months. He questions fighting against Napoleon; Andrew replies that wars would not exist if people fought only from conviction, and admits his present life does not suit him."
+    ],
+    [
+      "Chapter 7 · A strained marriage",
+      "Lise joins Pierre and Andrew and expresses distress about the coming war and being left in the country without her friends. She tells Andrew that he has changed and treats her like a child. Pierre is uncomfortable and tries to comfort her or leave, but Andrew insists he stay. The couple’s private exchange reveals the strain beneath Lise’s cheerful public appearance; they part for the evening with cold politeness."
+    ],
+    [
+      "Chapter 8 · Andrew’s advice to Pierre",
+      "Over supper Andrew confides his frustration with married life and social obligations, urging Pierre not to marry prematurely. Pierre admires his friend’s determination and intellect. When the conversation turns to Pierre’s own uncertain future, Andrew warns him against Anatole’s drinking and partying circle. Pierre acknowledges that the lifestyle prevents him from thinking clearly and gives his word not to attend Anatole’s gathering that night."
+    ],
+    [
+      "Chapter 9 · Anatole’s drinking party",
+      "Pierre breaks his promise and goes to Anatole’s gathering. Amid drinking, gambling and a young bear, Dolokhov wagers with English naval officer Stevens that he can drink an entire bottle of rum while sitting outside an upper-floor window without holding on. He wins. The intoxicated Pierre wants to repeat the feat, but Anatole distracts him by proposing another outing; Pierre picks up the bear and dances with it."
+    ],
+    [
+      "Chapter 10 · A Moscow name day and society gossip",
+      "Vasili secures Boris’s transfer into the Semenov Guards but not onto Kutuzov’s staff. In Moscow, Anna Mikhailovna stays with the Rostovs during the joint name day of the countess and her youngest daughter. Visitors discuss the reported bear-and-policeman prank: Pierre has been sent to Moscow, Dolokhov demoted, and Anatole ordered out of Petersburg. Anna also explains that Count Cyril Bezukhov is seriously ill, and that his fortune might go to Pierre or Vasili through his wife; the outcome is unknown."
+    ],
+    [
+      "Chapter 11 · The Rostov children",
+      "Thirteen-year-old Natasha rushes laughing into the drawing room with her doll Mimi, interrupting the formal visit. Her father embraces her; the countess pretends to scold her. Nicholas, Boris, Sonya and Petya join the scene. The narrator contrasts the composed Boris with his enthusiastic, easily embarrassed childhood friend Nicholas. Boris makes a joke about the doll; Natasha runs away, Boris follows after asking his mother about the carriage, and Petya runs after them."
     ]
   ],
   "context": [
@@ -194,15 +268,15 @@
   "names": [
     [
       "Given name + patronymic",
-      "Anna Pavlovna means Anna, daughter of Pavel. Anna Mikhailovna means Anna, daughter of Mikhail."
+      "A patronymic identifies a person's father: -ovich or -evich for men, -ovna or -evna for women."
     ],
     [
       "Surname forms",
-      "Rostov and Rostova, Bolkonsky and Bolkonskaya, are masculine and feminine forms of the same family names."
+      "Russian surnames often have masculine and feminine endings (for example, -ov and -ova)."
     ],
     [
       "Nicknames and translations",
-      "Natasha is a familiar form of Natalya; Andrei may be Andrew or André."
+      "Russian given names may appear in familiar forms or English equivalents."
     ],
     [
       "Two Annas",
